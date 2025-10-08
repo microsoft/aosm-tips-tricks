@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "publisherName": {
+      "value": "aosm-nf-demo-publisher-0316"
+    },
+    "acrArtifactStoreName": {
+      "value": "aosm-nf-demo-artifactStore"
+    },
+    "artifactManifestName": {
+      "value": "aosm-nf-demo-artifactManifest"
+    },
+    "nfdGroupName": {
+      "value": "aosm-nf-demo-nfdg"
+    },
+    "nsdGroupName": {
+      "value": "aosm-demo-nsdg"
+    },
+    "nfTemplateName": {
+      "value": "nftemplate"
+    }
+  }
+}

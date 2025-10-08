@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "ExistingPublisherName": {
+      "value": "aosm-nf-demo-publisher-0316"
+    },
+    "ExistingAcrArtifactStoreName": {
+      "value": "aosm-nf-demo-artifactStore"
+    },
+    "ExistingNfdGroupName": {
+      "value": "aosm-nf-demo-nfdg"
+    },
+    "ExistingNsdgName": {
+      "value": "aosm-demo-nsdg"
+    },
+    "nfdVersion": {
+      "value": "1.0.0"
+    },
+    "nsdVersion": {
+      "value": "1.0.0"
+    },
+    "nfTemplateName": {
+      "value": "nftemplate"
+    },
+    "nfTemplateVersion": {
+      "value": "1.0.0"
+    },
+    "nfCGSchemaName": {
+      "value": "aosm-nf-cgsschema"
+    },
+    "siteSpecificCGSchemaName": {
+      "value": "aosm-nf-sitespecific-cgsschema"
+    },
+    "nfviFromSite": {
+      "value": "nfvi"
+    }
+  }
+}

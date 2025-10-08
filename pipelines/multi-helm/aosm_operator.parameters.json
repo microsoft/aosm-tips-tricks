@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "ExistingPublisherName": {
+      "value": "aosm-nf-demo-publisher-0316"
+    },
+    "ExistingPublisherResourceGroup": {
+      "value": "aosm-nf-demo-publisher3"
+    },
+    "ExistingnfCGSchemaName": {
+      "value": "aosm-nf-cgsschema"
+    },
+    "ExistingSiteSpecificCGSchemaName": {
+      "value": "aosm-nf-sitespecific-cgsschema"
+    },
+    "ExistingNsdgName": {
+      "value": "aosm-demo-nsdg"
+    },
+    "ExistingNsdVersion": {
+      "value": "1.0.0"
+    },
+    "siteSpecificCGVName": {
+      "value": "aosm-nf-sitespecific-cgvalue"
+    },
+    "nfCGVName": {
+      "value": "aosm-nf-cgvalue"
+    },
+    "siteName": {
+      "value": "aosm-nf-site"
+    },
+    "nfviName": {
+      "value": "nfvi"
+    },
+    "customlocationId": {
+      "value": "/subscriptions/56951e4c-2008-4bca-88ba-d2d2eab9fede/resourceGroups/aosm-nf-demo/providers/Microsoft.ExtendedLocation/customLocations/aosm-customloc"
+    },
+    "snsName": {
+      "value": "aosm-nf-sitenetworkservice"
+    }
+  }
+}
