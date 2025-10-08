@@ -1,4 +1,4 @@
-# Project
+# About AOSM Tips & Tricks Project
 
 This project consildates tips, tricks and other documentation to simplify use of Azure Operator Service Manager.
 
