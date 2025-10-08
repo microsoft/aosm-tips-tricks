@@ -1,0 +1,10 @@
+{
+  "nfValues": {
+    "location": "eastus",
+    "publisherName": "aosm-nf-demo-publisher",
+    "networkFunctionDefinitionGroupName": "aosm-nf-demo-nfdg",
+    "networkFunctionDefinitionVersion": "1.0.0",
+    "networkFunctionDefinitionOfferingLocation": "eastus",
+    "chart2Configuration": "chart2Configuration"
+  }
+}

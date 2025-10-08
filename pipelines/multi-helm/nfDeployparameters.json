@@ -1,0 +1,14 @@
+{
+      "chart1UniqueInstanceName": {
+        "type": "string"
+      },
+      "chart2Configuration": {
+        "type": "string"
+      },
+      "chart3Ipaddress": {
+        "type": "string"
+      },
+      "chart4fqdn": {
+        "type": "string"
+      }
+}

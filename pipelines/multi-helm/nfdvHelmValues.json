@@ -1,0 +1,26 @@
+{
+	"chart1Values": {
+		"image": {
+			"registry": ""
+		},
+		"chart1UniqueInstanceName":"{deployParameters.chart1UniqueInstanceName}"
+	},
+	"chart2Values": {
+		"image": {
+			"registry": ""
+		},
+		"chart2Configuration":"{deployParameters.chart2Configuration}"
+	},
+	"chart3Values": {
+		"image": {
+			"registry": ""
+		},
+		"chart3Ipaddress":"{deployParameters.chart3Ipaddress}"
+	},
+	"chart4fqdn": {
+		"image": {
+			"registry": ""
+		},
+		"chart4fqdn":"{deployParameters.chart4fqdn}"
+	}
+}

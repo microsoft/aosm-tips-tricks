@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-06/schema#",
+  "type": "object",
+  "properties": {
+    "nfValues": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "description": "The location of the NF deployment."
+        },
+        "publisherName": {
+          "type": "string",
+          "description": "The publisher name."
+        },
+        "networkFunctionDefinitionOfferingLocation": {
+          "type": "string",
+          "description": "The network function definition offering location."
+        },
+        "networkFunctionDefinitionGroupName": {
+          "type": "string",
+          "description": "The network function definition group name."
+        },
+        "networkFunctionDefinitionVersion": {
+          "type": "string",
+          "description": "The network function definition version."
+        },
+        "chart2Configuration": {
+          "type": "string",
+          "description": "Sample NF configuration overrides for chart 2 which stays the same across all sites."
+        }
+      }
+    }
+  },
+  "required": [
+    "nfValues"
+  ]
+}

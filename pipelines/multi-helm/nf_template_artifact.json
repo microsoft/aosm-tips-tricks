@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "siteSpecificValues": {
+      "type": "object"
+    },
+    "nfValues": {
+      "type": "object"
+    },
+    "nfviIdValue":{
+      "type" : "string"
+    },
+    "config": {
+      "type": "object",
+      "defaultValue": "[union(parameters('nfValues'), parameters('siteSpecificValues'))]"
+    }
+  },
+  "variables": {
+    "deploymentValues": {
+      "chart1UniqueInstanceName": "[format('{0}', parameters('config').chart1UniqueInstanceName)]",
+      "chart2Configuration": "[format('{0}', parameters('config').chart2Configuration)]",
+      "chart3Ipaddress": "[format('{0}', parameters('config').chart3Ipaddress)]",
+      "chart4fqdn": "[format('{0}', parameters('config').chart4fqdn)]"
+    }
+  },
+  "resources": [
+    {
+      "type": "Microsoft.HybridNetwork/networkFunctions",
+      "apiVersion": "2022-09-01-preview",
+      "name": "[concat('aosm_nf_test', uniqueString(resourcegroup().id))]",
+      "location": "[parameters('config').location]",
+      "properties": {
+        "publisherName": "[parameters('config').publisherName]",
+        "publisherScope": "Private",
+        "networkFunctionDefinitionGroupName": "[parameters('config').networkFunctionDefinitionGroupName]",
+        "networkFunctionDefinitionOfferingLocation": "[parameters('config').networkFunctionDefinitionOfferingLocation]",
+        "networkFunctionDefinitionVersion": "[parameters('config').networkFunctionDefinitionVersion]",
+        "nfviType": "AzureArcKubernetes",
+        "nfviId": "[parameters('nfviIdValue')]",
+        "allowSoftwareUpdate": true,
+        "deploymentValues": "[string(variables('deploymentValues'))]"
+      }
+    }
+  ]
+}

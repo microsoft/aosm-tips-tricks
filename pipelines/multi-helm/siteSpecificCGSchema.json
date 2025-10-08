@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-06/schema#",
+  "type": "object",
+  "properties": {
+    "siteSpecificValues": {
+      "type": "object",
+      "properties": {
+        "chart1UniqueInstanceName": {
+          "type": "string",
+          "description": "The NF unique instance name."
+        },
+        "chart3Ipaddress": {
+          "type": "string",
+          "description": "Ipaddress for the application deploying on chart3"
+        },
+        "chart4fqdn": {
+          "type": "string",
+          "description": "fqdn for the application deploying on chart4"
+        }
+      }
+    }
+  },
+  "required": [
+    "siteSpecificValues"
+  ]
+}

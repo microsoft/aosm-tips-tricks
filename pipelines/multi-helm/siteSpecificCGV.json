@@ -1,0 +1,7 @@
+{
+  "siteSpecificValues": {
+    "chart1UniqueInstanceName": "site1-nf1",
+    "chart3Ipaddress": "10.0.0.2",
+    "chart4fqdn": "chart4.com"
+  }
+}
